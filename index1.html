@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        class cars {
+            constructor(Name, Type, Color) {
+                this.Name = Name;
+                this.Type = Type;
+                this.Color = Color;
+            }
+            display() {
+                document.write("Car name is " + this.Name + " Car type is " + this.Type + " Car color is " + this.Color);
+                document.write("<br>");
+
+            }
+
+        }
+        var car = new cars("BMW", "Sedan", "Black");
+        car.display();
+        var car1 = new cars("Audi", "SUV", "Red");
+        car1.display();
+        var car2 = new cars("Ford", "Truck", "white");
+        car2.display();
+
+
+    </script>
+</body>
+
+</html>
